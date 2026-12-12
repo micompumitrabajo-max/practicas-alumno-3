@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Vende por Live sin caos. Ordená tu inventario, cobrá y despachá tus ventas en un solo lugar." />
+    <title>VendeLive — Vende por Live sin caos.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="VendeLive, inicio">
+        <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span>VendeLive</span>
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="#funciones">Funciones</a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a class="nav-login" href="#entrar">Entrar <span aria-hidden="true">↗</span></a>
+      </nav>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav">Menú</button>
+    </header>
+
+    <main id="inicio">
+      <section class="hero section-wrap">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> La forma simple de vender en vivo</div>
+          <h1>Vende por Live<br /><em>sin caos.</em></h1>
+          <p class="hero-text">Tu inventario, tus ventas por WhatsApp, tus pagos y tus envíos. Todo ordenado para que vos te concentres en vender.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#entrar">Quiero probarlo <span>→</span></a>
+            <a class="text-link" href="#funciones">Conocé cómo funciona <span>↓</span></a>
+          </div>
+          <p class="microcopy"><span class="shield">✦</span> Hecho para emprendedoras que venden en serio</p>
+        </div>
+        <div class="hero-visual" aria-label="Panel de control de VendeLive">
+          <div class="orb orb-one"></div><div class="orb orb-two"></div>
+          <div class="dashboard-card">
+            <div class="dash-top"><span class="dash-label">Resumen de hoy</span><span class="dash-menu">•••</span></div>
+            <div class="dash-number">$ 248.650 <span>+18,4%</span></div>
+            <div class="chart" aria-hidden="true">
+              <div class="chart-grid"><span></span><span></span><span></span></div>
+              <svg viewBox="0 0 420 128" preserveAspectRatio="none"><defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#ff9568" stop-opacity=".35"/><stop offset="1" stop-color="#ff9568" stop-opacity="0"/></linearGradient></defs><path class="area" d="M0 105 C35 101 45 75 80 84 S125 42 158 64 S205 80 230 55 S280 77 310 42 S350 63 375 28 S403 47 420 10 L420 128 L0 128Z"/><path class="line" d="M0 105 C35 101 45 75 80 84 S125 42 158 64 S205 80 230 55 S280 77 310 42 S350 63 375 28 S403 47 420 10"/></svg>
+              <div class="chart-labels"><span>Lun</span><span>Mar</span><span>Mié</span><span>Jue</span><span>Vie</span><span>Sáb</span><span>Dom</span></div>
+            </div>
+            <div class="dash-stats"><div><span>Pedidos</span><strong>34</strong></div><div><span>Stock bajo</span><strong class="warning">3</strong></div><div><span>Por enviar</span><strong>12</strong></div></div>
+          </div>
+          <div class="float-card stock-card"><span class="float-icon orange">▦</span><div><small>Inventario actualizado</small><strong>Todo en orden <b>✓</b></strong></div></div>
+          <div class="float-card sale-card"><span class="float-icon purple">✦</span><div><small>Nueva venta</small><strong>Pedido #1294 <b>+$ 12.400</b></strong></div></div>
+        </div>
+      </section>
+
+      <section class="trusted section-wrap"><span>Para quienes convierten cada live en una oportunidad</span><div class="trusted-line"></div><span class="trusted-note">Más orden.<br />Más ventas.</span></section>
+
+      <section class="features section-wrap" id="funciones">
+        <div class="section-heading"><div><p class="kicker">TODO EN UN SOLO LUGAR</p><h2>Vendé más.<br /><span>Gestioná menos.</span></h2></div><p class="section-intro">De la transmisión al envío, VendeLive te acompaña en cada paso para que tu negocio crezca sin perder el control.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card feature-orange"><div class="feature-number">01</div><div class="feature-icon">▦</div><h3>Inventario<br />automático</h3><p>El stock se actualiza solo con cada venta. Siempre sabés qué tenés disponible.</p><a href="#como-funciona" aria-label="Ver inventario automático">↗</a><div class="mini-inventory"><span>Remera básica</span><b>24</b><span>Jean wide leg</span><b>8</b><span>Campera denim</span><b>3</b></div></article>
+          <article class="feature-card feature-purple"><div class="feature-number">02</div><div class="feature-icon">◌</div><h3>Ventas por<br />WhatsApp</h3><p>Convertí cada mensaje en un pedido claro, sin perderte en el chat.</p><a href="#como-funciona" aria-label="Ver ventas por WhatsApp">↗</a><div class="mini-chat"><span>✓</span> Pedido confirmado</div></article>
+          <article class="feature-card feature-yellow"><div class="feature-number">03</div><div class="feature-icon">▣</div><h3>Etiqueta<br />al instante</h3><p>Generá e imprimí tus etiquetas sin cargar datos dos veces.</p><a href="#como-funciona" aria-label="Ver etiqueta al instante">↗</a><div class="mini-label">VENDE<span>LIVE</span><small>ORDEN #1294</small></div></article>
+          <article class="feature-card feature-dark"><div class="feature-number">04</div><div class="feature-icon">↗</div><h3>Envíos<br />listos</h3><p>Todo preparado para despachar. Menos vueltas, más entregas.</p><a href="#como-funciona" aria-label="Ver envíos listos">↗</a><div class="mini-route"><span>Buenos Aires</span><b>→</b><span>Rosario</span></div></article>
+        </div>
+      </section>
+
+      <section class="workflow" id="como-funciona"><div class="section-wrap workflow-inner"><div><p class="kicker">DEL LIVE A LA PUERTA</p><h2>Tu energía está<br /><em>en vender.</em></h2></div><div class="workflow-steps"><div><b>01</b><span>Transmití</span><p>Conectá con tu comunidad y mostrales lo que amás.</p></div><div><b>02</b><span>Ordená</span><p>VendeLive captura cada pedido y mantiene tu stock al día.</p></div><div><b>03</b><span>Despachá</span><p>Prepará tus paquetes y dejá que el resto fluya.</p></div></div></div></section>
+
+      <section class="cta section-wrap" id="entrar"><div class="cta-art"><span>✦</span><span>↗</span><span>✺</span></div><p class="kicker">MUY PRONTO</p><h2>Tu próximo live<br /><em>empieza acá.</em></h2><p>Estamos preparando algo grande para que vender online sea mucho más simple.</p><a class="button button-dark" href="mailto:hola@vendelive.app">Avisame cuando esté listo <span>→</span></a><div class="coming-soon"><span class="live-dot"></span> Próximamente</div></section>
+    </main>
+
+    <footer class="footer section-wrap"><a class="brand" href="#inicio"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span>VendeLive</span></a><span>© 2025 VendeLive</span><div><a href="#inicio">Instagram</a><a href="#inicio">Contacto</a><a href="#inicio">Privacidad</a></div></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
